@@ -64,12 +64,16 @@ This is the Demo Recordings section.
 
 ### Contact
 
-- [Email](mailto:timeless@gmail.com)
+&nbsp;&nbsp;&nbsp;&nbsp;[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cos301capstone@gmail.com?subject[GitHub])
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ### Members
 
 | Member | Links | Profile |
-| --- | --- | --- |
-| Gerard Nagura<br/><img src="https://drive.google.com/uc?id=11c8uhchgVf46JUwNFV3I0qd3SAmF1b5T" width="100" height="100" style="border-radius: 50%;" /> | [LinkedIn](https://www.linkedin.com/in/johndoe/)<br/>[GitHub](https://github.com/johndoe) | Computer Science student at XYZ University |
-| Jane Smith<br/><img src="https://drive.google.com/uc?id=789012" width="50" height="50" style="border-radius: 50%;" /> | [LinkedIn](https://www.linkedin.com/in/janesmith/)<br/>[GitHub](https://github.com/janesmith) | Electrical Engineering student at ABC University |
-| ... | ... | ... |
+|:-:|-|-|
+| Gerard Nagura <br> <img src="https://drive.google.com/uc?export=view&id=11c8uhchgVf46JUwNFV3I0qd3SAmF1b5T" width="150"/> <br> u19004232| [![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn Profile")](https://www.linkedin.com/in/isakvdw/) <br> [![image](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "Github Profile")](https://github.com/Isakvdw) | Computer Science student at XYZ University  |
+
+
+
+
+
