@@ -4,4 +4,4 @@ This wiki is meant to provide useful information and resources for developers an
 
 Please use the links on the right to navigate to different pages.
 
-![My Project Logo](https://drive.google.com/drive/u/1/folders/18E4_YCs2ccyeWd4USfvHHup69ITb9fZE)
+![My Project Logo](https://drive.google.com/file/d/1dCS_5UFplIeyGxsxh_MeQVaQZxx9zyg7/view?usp=share_link)
