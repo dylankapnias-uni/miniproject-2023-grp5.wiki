@@ -64,7 +64,7 @@ This is the Demo Recordings section.
 
 ### Contact
 
-&nbsp;&nbsp;&nbsp;&nbsp;[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cos301capstone@gmail.com?subject[GitHub])
+&nbsp;&nbsp;&nbsp;&nbsp;[![image](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:u21432962@tuks.co.za?subject[GitHub])
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 ### Members
