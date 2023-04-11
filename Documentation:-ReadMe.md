@@ -32,6 +32,7 @@ This is the Demo Recordings section.
 
 ### Software Requirements Specification
 - [SRS V1](https://drive.google.com/file/d/1gL0WTK0do-4rd5aAksWKBgLubJkmgd_C/view?usp=sharing)
+- [SRS V2](https://drive.google.com/file/d/1gL0WTK0do-4rd5aAksWKBgLubJkmgd_C/view?usp=sharing)
 
 ### Architecture Document
 - [Example link to Google Drive item](insert-link-here)
