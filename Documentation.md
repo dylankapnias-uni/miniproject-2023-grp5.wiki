@@ -26,22 +26,16 @@ Timeless is a dating application that utilizes a unique "time gifting" system to
 - [SRS V1](https://drive.google.com/file/d/1gL0WTK0do-4rd5aAksWKBgLubJkmgd_C/view?usp=sharing)
 - [SRS V2](https://www.overleaf.com/1739741217jxbkgwchzsxn)
 
-### Architecture Document
+### Architecture
 - [Example link to Google Drive item](insert-link-here)
 
-### Code Standards
+### Engineering
 - [Example link to Google Drive item](insert-link-here)
 
-### User Manual - System Tutorials
+### Testing
 - [Example link to Google Drive item](insert-link-here)
 
-### Technical Installation Manual
-- [Example link to Google Drive item](insert-link-here)
-
-### Deployment Diagram
-- [Example link to Google Drive item](insert-link-here)
-
-### Testing Policy
+### Deployment
 - [Example link to Google Drive item](insert-link-here)
 
 ### Research and Development
