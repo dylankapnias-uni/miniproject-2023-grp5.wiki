@@ -16,10 +16,6 @@
 
 Timeless is a dating application that utilizes a unique "time gifting" system to encourage more meaningful and intentional communication between users. Users are given a limited amount of "time" to spend on sending and receiving messages, creating a sense of value and urgency around each interaction. The app also incorporates location-based matching algorithms, advanced security measures, and a range of engaging features to enhance the overall user experience. Overall, Timeless aims to foster genuine connections and promote a more intentional approach to online dating.
 
-## Demo Recordings
-
-This is the Demo Recordings section.
-
 ## Demo Slides
 
 [Group 5 - Demo 1](https://drive.google.com/file/d/1FKsy_R4RIoeR1oO3RT6Yj55qIAX5hOyYxRttVo5MxfQ/view?usp=sharing)
