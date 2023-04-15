@@ -16,6 +16,19 @@
 
 Timeless is a dating application that utilizes a unique "time gifting" system to encourage more meaningful and intentional communication between users. Users are given a limited amount of "time" to spend on sending and receiving messages, creating a sense of value and urgency around each interaction. The app also incorporates location-based matching algorithms, advanced security measures, and a range of engaging features to enhance the overall user experience. Overall, Timeless aims to foster genuine connections and promote a more intentional approach to online dating.
 
+##Project Methodology
+
+The software development process will be managed by our development team using Agile approach. This strategy places a focus on cooperation, adaptability, and ongoing improvement to make sure the software satisfies our clients' demands.
+
+Key features of our Agile approach during this project include:
+
+* Regular two week sprints: Our team will work in fortnightly sprints to deliver working and usable software in small increments
+
+* Continuous Testing: We will test software throughout the development process to address any issues as early as possible
+
+* Consistent Communication: We have established a regular meeting schedule, our team will meet fortnightly to discuss project progress and address any issues or concerns. In addition, we will have a weekly mentor meeting to receive guidance and support. Communication between team roles will be ongoing and frequent to ensure that everyone is aligned and working together effectively.
+
+
 ## Demo Slides
 
 [Group 5 - Demo 1](https://drive.google.com/file/d/1FKsy_R4RIoeR1oO3RT6Yj55qIAX5hOyYxRttVo5MxfQ/view?usp=sharing)
@@ -23,14 +36,16 @@ Timeless is a dating application that utilizes a unique "time gifting" system to
 ## Documentation
 
 ### Software Requirements Specification
-- [SRS V1](https://drive.google.com/file/d/1gL0WTK0do-4rd5aAksWKBgLubJkmgd_C/view?usp=sharing)
+- [SRS V1](https://drive.google.com/file/d/1aDhmNUSEqBUZvlJVp-hfEW7TxncdoRRH/view?usp=sharing)
 - [SRS V2](https://www.overleaf.com/1739741217jxbkgwchzsxn)
 
 ### Architecture
-- [Example link to Google Drive item](insert-link-here)
+- [Architecture Document](https://www.overleaf.com/read/pykvkwfgmmwt)
 
 ### Engineering
-- [Example link to Google Drive item](insert-link-here)
+- [Data](https://drive.google.com/file/d/1dGTjwMW6bUNERH2ASg-gSUf70bY8WDxocfuNHs_vuH0/view?usp=sharing)
+- [Integration](https://drive.google.com/file/d/1bErjNuqIUJMCFiKi-1Y8YNlY_4eBna0FEWeTKiXWaOk/view?usp=sharing)
+
 
 ### Testing
 - [Example link to Google Drive item](insert-link-here)
@@ -43,8 +58,8 @@ Timeless is a dating application that utilizes a unique "time gifting" system to
 
 ## Project Management
 
-- [Project Code Board](https://github.com/users/dylankapnias-uni/projects/2)
 - [Project Document Board](https://github.com/users/dylankapnias-uni/projects/1)
+- [Project Code Board](https://github.com/users/dylankapnias-uni/projects/2)
 - [CI/CD - Github Actions](https://github.com/dylankapnias-uni/miniproject-2023-grp5/actions)
 
 ## Team
