@@ -40,7 +40,7 @@ Key features of our Agile approach during this project include:
 - [SRS V2](https://drive.google.com/file/d/1DRfkrEKxRqwjRPKFllNtIY7bHrb-xt_F/view?usp=sharing)
 
 ### Architecture
-- [Architecture Document](https://drive.google.com/file/d/1BBWJk9UvGqWhIRd4gvn8ctVHyZjjjCEt/view?usp=sharing)
+- [Architecture Document](https://drive.google.com/file/d/1BBWJk9UvGqWhIRd4gvn8ctVHyZjjjCEt/view?usp=share_link)
 
 ### Engineering
 - [Data](https://drive.google.com/file/d/1dGTjwMW6bUNERH2ASg-gSUf70bY8WDxocfuNHs_vuH0/view?usp=sharing)
