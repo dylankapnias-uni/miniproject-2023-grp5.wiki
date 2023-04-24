@@ -55,7 +55,7 @@ Key features of our Agile approach during this project include:
 - [Deployment Diagram](https://drive.google.com/file/d/13t4zcjMTxWgQKxngKJXjmmQoWK68zEBR/view?usp=sharing)
 
 ### Research and Development
-- [Example link to Google Drive item](insert-link-here)
+- [R&D Document](https://www.overleaf.com/read/kjndtggpkrcp)
 
 ## Project Management
 
