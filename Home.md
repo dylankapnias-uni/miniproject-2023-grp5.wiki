@@ -4,4 +4,4 @@ This wiki is meant to provide useful information and resources for developers an
 
 Please use the links on the right to navigate to different pages.
 
-![Timeless Logo](https://drive.google.com/uc?id=1dCS_5UFplIeyGxsxh_MeQVaQZxx9zyg7)
+<p align = "center"> ![Timeless Logo](https://drive.google.com/uc?id=1dCS_5UFplIeyGxsxh_MeQVaQZxx9zyg7)</p>
