@@ -57,6 +57,9 @@ Key features of our Agile approach during this project include:
 ### Research and Development
 - [R&D Document](https://www.overleaf.com/read/kjndtggpkrcp)
 
+### User Interface Design
+- [Figma Document](https://www.figma.com/file/MDZVJS71KJ30L63w9rcn8A/Design?node-id=0%3A1&t=LQ1Pp5M4JZJO8eE9-1)
+
 ## Project Management
 
 - [Project Document Board](https://github.com/users/dylankapnias-uni/projects/1)
