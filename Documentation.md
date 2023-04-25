@@ -40,6 +40,9 @@ Key features of our Agile approach during this project include:
 - [SRS V2](https://drive.google.com/file/d/1DRfkrEKxRqwjRPKFllNtIY7bHrb-xt_F/view?usp=sharing)
 - [SRS V3](https://www.overleaf.com/read/vhsfnnstpmpc)
 
+### User Interface Design
+- [Figma Document](https://www.figma.com/file/MDZVJS71KJ30L63w9rcn8A/Design?node-id=0%3A1&t=RRxer9Ye3xeuKm2w-1)
+
 ### Architecture
 - [Architecture Document](https://drive.google.com/file/d/1BBWJk9UvGqWhIRd4gvn8ctVHyZjjjCEt/view?usp=share_link)
 
@@ -56,9 +59,6 @@ Key features of our Agile approach during this project include:
 
 ### Research and Development
 - [R&D Document](https://www.overleaf.com/read/kjndtggpkrcp)
-
-### User Interface Design
-- [Figma Document](https://www.figma.com/file/MDZVJS71KJ30L63w9rcn8A/Design?node-id=0%3A1&t=LQ1Pp5M4JZJO8eE9-1)
 
 ## Project Management
 
