@@ -31,7 +31,7 @@ Key features of our Agile approach during this project include:
 
 ## Demo Slides
 
-[Group 5 - Demo 1](https://drive.google.com/file/d/1FKsy_R4RIoeR1oO3RT6Yj55qIAX5hOyYxRttVo5MxfQ/view?usp=sharing)
+[Demo 1](https://drive.google.com/file/d/1FKsy_R4RIoeR1oO3RT6Yj55qIAX5hOyYxRttVo5MxfQ/view?usp=sharing)
 
 ## Documentation
 
@@ -41,7 +41,7 @@ Key features of our Agile approach during this project include:
 - [SRS V3](https://www.overleaf.com/read/vhsfnnstpmpc)
 
 ### User Interface Design
-- [Figma Document](https://www.figma.com/file/MDZVJS71KJ30L63w9rcn8A/Design?node-id=0%3A1&t=RRxer9Ye3xeuKm2w-1)
+- [Figma Design](https://www.figma.com/file/MDZVJS71KJ30L63w9rcn8A/Design?node-id=0%3A1&t=RRxer9Ye3xeuKm2w-1)
 
 ### Architecture
 - [Architecture Document](https://drive.google.com/file/d/1BBWJk9UvGqWhIRd4gvn8ctVHyZjjjCEt/view?usp=share_link)
@@ -55,9 +55,6 @@ Key features of our Agile approach during this project include:
 
 ### Testing
 - [Testing Document](https://www.overleaf.com/4444853314wgqpwdtwjwzz)
-
-### Deployment
-- [Deployment Diagram](https://drive.google.com/file/d/13t4zcjMTxWgQKxngKJXjmmQoWK68zEBR/view?usp=sharing)
 
 ### Research and Development
 - [R&D Document](https://www.overleaf.com/read/kjndtggpkrcp)
