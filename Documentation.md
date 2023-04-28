@@ -5,8 +5,7 @@
 ## Table of Contents
 
 - [Project Description](#project-description)
-- [Project Day](#project-day)
-- [Demo Recordings](#demo-recordings)
+- [Project Methodology](#project-methodology)
 - [Demo Slides](#demo-slides)
 - [Documentation](#documentation)
 - [Project Management](#project-management)
