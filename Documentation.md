@@ -14,7 +14,7 @@
 
 ## Project Description
 
-Timeless is a dating application that utilizes a unique "time gifting" system to encourage more meaningful and intentional communication between users. Users are given a limited amount of "time" to spend on sending and receiving messages, creating a sense of value and urgency around each interaction. The app also incorporates location-based matching algorithms, advanced security measures, and a range of engaging features to enhance the overall user experience. Overall, Timeless aims to foster genuine connections and promote a more intentional approach to online dating.
+Timeless is a dating application that utilizes a unique "time gifting" system to encourage more meaningful and intentional communication between users. Users are given a limited amount of "time" to spend on sending and receiving messages, creating a sense of value and urgency around each interaction. The app also incorporates advanced security measures, and a range of engaging features to enhance the overall user experience such as a time ranking system. Overall, Timeless aims to foster genuine connections and promote a more intentional approach to online dating.
 
 ## Project Methodology
 
@@ -50,8 +50,6 @@ Key features of our Agile approach during this project include:
 - [Data](https://drive.google.com/file/d/1dGTjwMW6bUNERH2ASg-gSUf70bY8WDxocfuNHs_vuH0/view?usp=sharing)
 - [Integration](https://drive.google.com/file/d/1bErjNuqIUJMCFiKi-1Y8YNlY_4eBna0FEWeTKiXWaOk/view?usp=sharing)
 - [Services](https://docs.google.com/document/d/1OXbKNmtBTj7lODz9YwO_p1U-JYp9dzafLq8c_7JPS0g/edit?usp=sharing)
-
-
 
 ### Testing
 - [Testing Document](https://www.overleaf.com/4444853314wgqpwdtwjwzz)
