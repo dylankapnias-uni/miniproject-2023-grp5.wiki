@@ -53,10 +53,10 @@ Key features of our Agile approach during this project include:
 - [Services](https://drive.google.com/file/d/1hh-bQk-gEPm7164KIgkZGnADssj3vi0A/view?usp=sharing)
 
 ### Testing
-- [Testing Document](https://www.overleaf.com/4444853314wgqpwdtwjwzz)
+- [Testing Document](https://drive.google.com/file/d/1wmuaZLdi3dcUvCuZbJ4BvKkd3by6urlV/view?usp=sharing)
 
 ### Research and Development
-- [R&D Document](https://www.overleaf.com/read/kjndtggpkrcp)
+- [R&D Document](https://drive.google.com/file/d/1RQ1zpjS7jfxFp55XzwzSJK1zX-FveF02/view?usp=share_link)
 
 ## Project Management
 
