@@ -1,9 +1,5 @@
 Archive of weekly summaries presented to Mentor
 
-- [Meeting Archive](https://drive.google.com/drive/folders/1YXLRv0tRWycS8We7tQKsxm0UKR6pv5Sc?usp=share_link)
-
-Sure, here is the updated table with an additional column for Meeting Minutes:
-
 | Date         | GitHub Issue                                                                 | Meeting Minutes |
 |--------------|------------------------------------------------------------------------------|-----------------|
 | 09 Mar, 2023  | [#2](https://github.com/dylankapnias-uni/miniproject-2023-grp5/issues/2)   | [Minutes](https://drive.google.com/drive/folders/1YXLRv0tRWycS8We7tQKsxm0UKR6pv5Sc?usp=share_link)             |
