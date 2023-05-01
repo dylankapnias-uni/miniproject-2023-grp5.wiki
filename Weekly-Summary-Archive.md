@@ -11,4 +11,4 @@ Archive of weekly summaries presented to Mentor
 | 23 Mar, 2023  | [#58](https://github.com/dylankapnias-uni/miniproject-2023-grp5/issues/58) | [Minutes](https://docs.google.com/document/d/1xqgiz69nKYaAdAHHsMrEmJDI1_jU5kbzV_-HEbFijQA/edit?usp=sharing)                   |
 | 24 Mar, 2023  | [#40](https://github.com/dylankapnias-uni/miniproject-2023-grp5/issues/40) |  [Minutes](https://docs.google.com/document/d/1Io3yBd4ODOrycQK5-ywMbPuP53jE95JsZNPu6HyoDRk/edit?usp=sharing)                  |
 | 31 Mar, 2023  | [#69](https://github.com/dylankapnias-uni/miniproject-2023-grp5/issues/69) | [Minutes](https://docs.google.com/document/d/1zSAH87OEkM4kDk5LB6ai2oOf3GmGhSVkzhirJuQzxiM/edit?usp=share_link)                   |
-| 15 Apr, 2023  | [#58](https://github.com/dylankapnias-uni/miniproject-2023-grp5/issues/69) | [Minutes](https://docs.google.com/document/d/1oPH1jaedCLZInaLoDocakWX8XI7mcix9gcBC0geyYj4/edit?usp=share_link)                   |
+| 15 Apr, 2023  | [#190](https://github.com/dylankapnias-uni/miniproject-2023-grp5/issues/190) | [Minutes](https://docs.google.com/document/d/1oPH1jaedCLZInaLoDocakWX8XI7mcix9gcBC0geyYj4/edit?usp=share_link)                   |
