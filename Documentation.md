@@ -31,8 +31,7 @@ Key features of our Agile approach during this project include:
 ## Demo Slides
 
 - [Demo 1](https://drive.google.com/file/d/1F_kN_ov9iQrRy_iTV4IeOIqzLUmwmWEg/view?usp=sharing)
-- [Demo 2]()
-
+- [Demo 2](https://drive.google.com/file/d/1fgphKNbVCwHHhK_DNkwkwzSjaUHbj3o-/view?usp=sharing)
 
 ## Documentation
 
