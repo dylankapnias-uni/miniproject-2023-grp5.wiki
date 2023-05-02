@@ -60,6 +60,7 @@ Key features of our Agile approach during this project include:
 
 ## Project Management
 
+- [Management Document](https://drive.google.com/file/d/1-4Ps13vTV28LFlkAgcOdF1Pe0dXn6Scf/view?usp=sharing)
 - [Project Document Board](https://github.com/users/dylankapnias-uni/projects/1)
 - [Project Code Board](https://github.com/users/dylankapnias-uni/projects/2)
 - [CI/CD - Github Actions](https://github.com/dylankapnias-uni/miniproject-2023-grp5/actions)
